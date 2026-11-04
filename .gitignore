@@ -1,0 +1,35 @@
+# Secrets - never commit
+.env
+*.pem
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# Database and Docker data
+pgdata/
+*.sqlite3
+
+# Large raw data and downloaded PDFs (keep only small samples in data/sample)
+data/raw/*
+!data/raw/.gitkeep
+data/pdf/
+models/*.pkl
+models/*.joblib
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
